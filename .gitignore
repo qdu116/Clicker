@@ -16,8 +16,8 @@ node_modules
 coverage
 
 # Production
-build
-dist
+#build
+#dist
 dist-ssr
 *.local
 
